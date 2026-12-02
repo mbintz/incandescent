@@ -128,7 +128,7 @@ It is natural to ask whether one can go further and drop `NoRel` altogether by l
   | $\Delta = c_{02} - c_2$ | $1$ | $1$ | $1$ | $2$ | $2$ | $2$ | $3$ | $3$ | $4$ |
 
   Whenever $\Delta > 0$, rational coprimality (`mem_of_mul_mem_coprime`) proves **no** decomposition $p_0^b p_2^b = \varpi^{c_{02}}\alpha_{02} + p_1^b\beta_{02}$ can satisfy $p_0^b \mid \alpha_{02}$ (otherwise cancelling $p_0^b$ gives $p_2^b \in (\varpi^{c_{02}}, p_1^b)$, contradicting minimality of $c_2$). Consequently, for subspaces $V_0 = \langle e_2 + \varpi^M e_0\rangle$, $V_1 = \langle e_1\rangle$, $V_2 = \langle e_2\rangle$ ($M \ge \rho + c_{02}$), an explicit vector $y = \Lambda_U W \in \mathrm{II}\setminus\mathrm{NN}$:
-  - only enters the single-level `MUD` span $\Lambda\operatorname{cst}(O^r) + \alpha_2\operatorname{LamLess}(s_2)\operatorname{cst}(V_2) + \mathrm{NN}$ after multiplying by $\varpi^\Delta$ (since $\varpi^\Delta \alpha_{02} \equiv p_0^b \alpha_2 \pmod{p_1^b}$)—incurring an exponent loss $\Delta \propto b$ that **breaks** the `2 * a₀ < b` budget in `LemmaCFull` / `ThmEFull`; and
+  - only enters the single-level `MUD` span $\Lambda\mathrm{cst}(O^r) + \alpha_2\mathrm{LamLess}(s_2)\mathrm{cst}(V_2) + \mathrm{NN}$ after multiplying by $\varpi^\Delta$ (since $\varpi^\Delta \alpha_{02} \equiv p_0^b \alpha_2 \pmod{p_1^b}$)—incurring an exponent loss $\Delta \propto b$ that **breaks** the `2 * a₀ < b` budget in `LemmaCFull` / `ThmEFull`; and
   - without that loss, genuinely depends on the **coupled congruence module** $(V_0 + \varpi^\rho O^r) \cap V_2$ rather than a single level $V_{s_2}$.
 
 - **Obstruction 2 — `D(s₀), U(s₁), U(s₂)` (`LemmaCValR` blow-up at the lower `up`):**

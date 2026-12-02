@@ -18,7 +18,7 @@ $$
 $$
 For every real $x$, the numbers of eigenvalues of $A$ and $C$ in $(-\infty,x]$ differ by at most one. Consequently their normalized spectral distribution functions differ uniformly by at most $1/m$. This applies also to the Fourier–Morita partner by unitary similarity.
 
-**Proof.** For $D=\operatorname{diag}(z_p)$, the boundary values and the coboundary formula give
+**Proof.** For $D=\mathrm{diag}(z_p)$, the boundary values and the coboundary formula give
 $$
 A=D^\dagger C D+\eta P.
 $$
@@ -34,19 +34,19 @@ There is also a finite-order converse. Expand both monic polynomials in $y=x-1$.
 
 **A third-moment test for the limiting law.** Let $b_m=(\mathcal F_{\rm KW} A)_{00}=m^{-1}\sum_{p,q}A_{pq}$. Along any sequence of these unitary solutions,
 $$
-\boxed{\qquad m^{-1}\operatorname{Tr}A^3=b_m+O(m^{-1}),\qquad}
+\boxed{\qquad m^{-1}\mathrm{Tr}A^3=b_m+O(m^{-1}),\qquad}
 $$
 with an absolute implied constant. A semicircle limit therefore requires $b_m\to0$. More generally, any common weak limit must have third moment equal to the common limit of these dual corner entries. The uniform fourth-moment bound in H13 justifies passing the third moment to a weak limit.
 
-To prove the estimate, let $s_j=(C^j)_{00}=\operatorname{Tr}(C^j)/m$. The formula for $A$ gives
+To prove the estimate, let $s_j=(C^j)_{00}=\mathrm{Tr}(C^j)/m$. The formula for $A$ gives
 $$
 s_3=\gamma^2(mb_m-\eta).
 $$
 Indeed, summing $\overline z_p z_{p-q}z_q$ over $p,q$ sums the triple products whose indices add to zero. Here $m\gamma^2=(d+1)/(d-1)=1+O(1/m)$, and $|b_m|\le1$ since the dual corner is a unitary $F$-matrix entry. To see explicitly how the exceptional coordinate affects the third moment, write $B=HCH$. Then
 $$
 \begin{aligned}
-\operatorname{Tr}(B^3-C^3)&=-3\eta s_3+3\eta^2s_1s_2-\eta^3s_1^3,\\
-\operatorname{Tr}((B+\eta P)^3-B^3)&=3\eta a(s_2-\eta s_1^2)+3\eta^2a s_1+\eta^3 .
+\mathrm{Tr}(B^3-C^3)&=-3\eta s_3+3\eta^2s_1s_2-\eta^3s_1^3,\\
+\mathrm{Tr}((B+\eta P)^3-B^3)&=3\eta a(s_2-\eta s_1^2)+3\eta^2a s_1+\eta^3 .
 \end{aligned}
 $$
 Both right sides are bounded uniformly since $s_1=\gamma z_0$, $s_2=\gamma^2(m-1+a)$, and $s_3=O(1)$. Division by $m$ proves the estimate. The draft’s GPU table already records $b_m$ as the dual $A_{00}$.
@@ -71,7 +71,7 @@ $$
 G_m^{\rm rel}(M_n(K))=
 \frac{1}{\mathcal D_m}\langle\mathbf 1|ST^nS(J_K-\mathbf d)\rangle .
 $$
-It is therefore exactly periodic in $n$ with period dividing $\operatorname{ord}(T)$. At $m=3$ that order is $39$. Take $n=0,1$ as representatives. These two fillings give $S^3$ and $\Sigma(2,3,7)$, respectively, up to orientation. In the latter case the H12 fiber data are $g=(1,3,1)$ and $\epsilon=(-1,1,-1)$, so the excess is $2\cdot2\cdot2/8=1$. The value is real, so the orientation choice gives the same result. For the figure-eight knot the $1/n$ filling is hyperbolic for $|n|\ge2$. [Ozsváth–Szabó, Corollary 1.3](https://intlpress.com/site/pub/files/_fulltext/journals/jsg/2019/0017/0001/JSG-2019-0017-0001-a006.pdf) · [Fintushel–Stern, discussion of figure-eight fillings](https://faculty.sites.uci.edu/rstern/files/2011/03/14_ConstLensSpacesSurgKnots.pdf) ∎
+It is therefore exactly periodic in $n$ with period dividing $\mathrm{ord}(T)$. At $m=3$ that order is $39$. Take $n=0,1$ as representatives. These two fillings give $S^3$ and $\Sigma(2,3,7)$, respectively, up to orientation. In the latter case the H12 fiber data are $g=(1,3,1)$ and $\epsilon=(-1,1,-1)$, so the excess is $2\cdot2\cdot2/8=1$. The value is real, so the orientation choice gives the same result. For the figure-eight knot the $1/n$ filling is hyperbolic for $|n|\ge2$. [Ozsváth–Szabó, Corollary 1.3](https://intlpress.com/site/pub/files/_fulltext/journals/jsg/2019/0017/0001/JSG-2019-0017-0001-a006.pdf) · [Fintushel–Stern, discussion of figure-eight fillings](https://faculty.sites.uci.edu/rstern/files/2011/03/14_ConstLensSpacesSurgKnots.pdf) ∎
 
 The same construction works simultaneously at any prescribed finite set of realized levels. Take $L$ to be the least common multiple of their twist orders. The two hyperbolic fillings $M_{jL}$ and $M_{jL+1}$, for $jL\ge2$, reproduce at every selected level the invariant of $S^3$ and of $\Sigma(2,3,7)$, respectively. The quantifiers matter. The pair of manifolds may depend on the chosen levels. The asymptotic for a **fixed** hyperbolic manifold as $m\to\infty$ is still open.
 
@@ -90,7 +90,7 @@ It remains to compute the two exceptional values. With $\Delta_5=29$, the quadra
 
 This rules out any formula for the exact level-five defect on closed hyperbolic homology spheres using only the Casson invariant and the homological linking data. The nonzero gap persists as the two surgery slopes grow on a single exterior. The level stays fixed in this statement.
 
-The same Casson obstruction occurs off resonance. For every realized level $m\equiv23\pmod{210}$ to which H12 applies, take $u=j\operatorname{ord}(T_m)+1$. Then $2,3,5,7$ are all coprime to $m\Delta_m$. In fact $\Delta_m\equiv 2,3,1\pmod{3,5,7}$, respectively, and $\Delta_m\equiv5\pmod8$. Quadratic reciprocity gives the fiber characters $(-1,-1,-1,+1)$ at $2,3,5,7$. H12 gives excesses $1,0$ for the two Brieskorn representatives, so the hyperbolic pair $W_{u,u},W_{-u,-u}$ has equal Casson invariants and a unit defect gap at each such level. The fillings can depend on $m$.
+The same Casson obstruction occurs off resonance. For every realized level $m\equiv23\pmod{210}$ to which H12 applies, take $u=j\mathrm{ord}(T_m)+1$. Then $2,3,5,7$ are all coprime to $m\Delta_m$. In fact $\Delta_m\equiv 2,3,1\pmod{3,5,7}$, respectively, and $\Delta_m\equiv5\pmod8$. Quadratic reciprocity gives the fiber characters $(-1,-1,-1,+1)$ at $2,3,5,7$. H12 gives excesses $1,0$ for the two Brieskorn representatives, so the hyperbolic pair $W_{u,u},W_{-u,-u}$ has equal Casson invariants and a unit defect gap at each such level. The fillings can depend on $m$.
 
 **A correction to the reference defect.** The last section of the draft groups torus bundles with lens-space gluings. A closed torus bundle evaluates a trace, whereas a lens space evaluates a vacuum matrix element. In particular $Z_m(T^3)=m^2+3$, while half the sum of the two full abelian $T^3$ invariants is $(m^2+\Delta_m)/2=m^2+2$. The defect under the stated full-abelian subtraction is exactly $1$. More generally, if $\chi_\pm$ are the two full torus characters in the lifts used in H7, projection to their even parts gives
 $$
@@ -135,5 +135,5 @@ Finally $x$ has mean zero and $x_j-x_{j-1}=h_j-\bar h$, where $\bar h=-x_1$. The
 
 ## Checks
 
-The characteristic-polynomial identity was checked symbolically on Huang–Lin’s complex $m=3$ solution. In that case $p_C(x)=(x+c)^3-3\gamma^2(x+c)-2\gamma^2\operatorname{Re}A_{21}$, with $c=1/(d-1)$, so the check needs no choice of cube root. The compression and radial identities were also tested on constructed reciprocal inputs at $m=3,9,45$ as checks of the coboundary algebra. Direct plumbing using the displayed $12\times12$ modular matrices gave $Z_3(\Sigma(2,3,7))-1/\mathcal D_3=0.9999999999999973$ to floating-point precision, consistent with the exact calculation above. At $m=5$ the $28\times28$ modular matrices reproduced the respective excesses $2,0$ for $\Sigma(2,3,5)$ and $\Sigma(2,3,7)$ with absolute errors below $2\times10^{-15}$. [Huang–Lin, §5.2.1](https://arxiv.org/abs/2007.00670)
+The characteristic-polynomial identity was checked symbolically on Huang–Lin’s complex $m=3$ solution. In that case $p_C(x)=(x+c)^3-3\gamma^2(x+c)-2\gamma^2\mathrm{Re}A_{21}$, with $c=1/(d-1)$, so the check needs no choice of cube root. The compression and radial identities were also tested on constructed reciprocal inputs at $m=3,9,45$ as checks of the coboundary algebra. Direct plumbing using the displayed $12\times12$ modular matrices gave $Z_3(\Sigma(2,3,7))-1/\mathcal D_3=0.9999999999999973$ to floating-point precision, consistent with the exact calculation above. At $m=5$ the $28\times28$ modular matrices reproduced the respective excesses $2,0$ for $\Sigma(2,3,5)$ and $\Sigma(2,3,7)$ with absolute errors below $2\times10^{-15}$. [Huang–Lin, §5.2.1](https://arxiv.org/abs/2007.00670)
 

@@ -34,7 +34,7 @@ For disjoint divisor representatives the exact geometric side, in the same heigh
  +\sum_{v\mid\infty}\langle c,T_p d\rangle_v
  \right].
 \]
-The first divisor has been corrected vertically to have intersection zero with each fiber component. The last terms are the archimedean Néron symbols. One can move representatives when necessary, or use Gross–Zagier’s regularization. The global identity \(T_p d=a_p c\) takes place in the Jacobian. Substituting linearly equivalent representatives into a **single** local symbol changes it by a term \(\log|u(c)|_v\) for a principal divisor \(\operatorname{div}(u)\). Only the global sum cancels that change. [Gross–Zagier, I §4 and III (0.1)](https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1007/BF01388809/fulltext.pdf)
+The first divisor has been corrected vertically to have intersection zero with each fiber component. The last terms are the archimedean Néron symbols. One can move representatives when necessary, or use Gross–Zagier’s regularization. The global identity \(T_p d=a_p c\) takes place in the Jacobian. Substituting linearly equivalent representatives into a **single** local symbol changes it by a term \(\log|u(c)|_v\) for a principal divisor \(\mathrm{div}(u)\). Only the global sum cancels that change. [Gross–Zagier, I §4 and III (0.1)](https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1007/BF01388809/fulltext.pdf)
 
 ### A computed off-diagonal contribution
 
@@ -45,7 +45,7 @@ Use \(T_{41}\). Both 41 and 3 are inert in \(K\). There is no ideal of norm 41, 
 The additional term proportional to the number of ideals of norm 41 vanishes.
 
 - At \(\ell=41\) the sum is empty.
-- At \(\ell=3\) the possibilities are \(n=3,6\). For \(n=3\), the remaining norm is \(287-32\cdot3=191\). This is a split prime in \(K\), giving two ideals. The factor \(\operatorname{ord}_3(3n)\) is 2, the norm-one ideal count is 1, and the discriminant factor is 1. For \(n=6\), the remaining norm is \(95=5\cdot19\). Both primes are inert, so the ideal count is zero.
+- At \(\ell=3\) the possibilities are \(n=3,6\). For \(n=3\), the remaining norm is \(287-32\cdot3=191\). This is a split prime in \(K\), giving two ideals. The factor \(\mathrm{ord}_3(3n)\) is 2, the norm-one ideal count is 1, and the discriminant factor is 1. For \(n=6\), the remaining norm is \(95=5\cdot19\). Both primes are inert, so the ideal count is zero.
 
 Consequently, with the subscript denoting the sum over places above the rational prime,
 \[
@@ -60,10 +60,10 @@ One can of course put \((\log p)\log(X/p)/p\) into \(c_p\). This produces precis
 
 ### Special divisors and Poincaré tests
 
-Kudla–Rapoport supply genuine single-prime support. For example, take the positive definite ternary index \(T=\operatorname{diag}(1,1,p)\) at an odd inert prime of their imaginary quadratic field. Then \(\mathrm{Diff}_0(T)=\{p\}\), and the local elementary divisors have exponents \(0,0,1\). In the setting of their Theorem 1.1, the \(T\)-component of the intersection is
+Kudla–Rapoport supply genuine single-prime support. For example, take the positive definite ternary index \(T=\mathrm{diag}(1,1,p)\) at an odd inert prime of their imaginary quadratic field. Then \(\mathrm{Diff}_0(T)=\{p\}\), and the local elementary divisors have exponents \(0,0,1\). In the setting of their Theorem 1.1, the \(T\)-component of the intersection is
 \[
-       \operatorname{length}\mathcal Z(T)\log p,
- \qquad E'_T(z,0)=C_1\,\operatorname{length}\mathcal Z(T)\log p\,q^T .
+       \mathrm{length}\mathcal Z(T)\log p,
+ \qquad E'_T(z,0)=C_1\,\mathrm{length}\mathcal Z(T)\log p\,q^T .
 \]
 Thus one can select a Fourier index and force its characteristic of support. The resulting coefficient measures a representation density and a cycle length. The identity supplies no factor \(a_p(f)\). For the cubic form, taking the defining imaginary quadratic field \(\mathbf Q(\sqrt{-3})\) makes the mismatch especially sharp: **every such inert prime has \(a_p(f_{\chi_3})=0\)**. The same observation applies to \(E_0\) over its CM field \(\mathbf Q(i)\). [Kudla–Rapoport, Theorem 1.1](https://www.math.uni-bonn.de/people/rapoport/myalggeom/preprints/special_cycles_on_unitaryII_nov4.pdf)
 
@@ -74,7 +74,7 @@ Pairing a modular generating series with a Poincaré series can extract a coeffi
 There is a precise formulation of the proposed local modification. In Li–Rapoport–Zhang’s conventions, for matching regular semisimple elements and matched spherical data it reads
 \[
  2\langle g\Delta,\mathbb T_\varphi\Delta\rangle_{\mathcal N_{n,n+1}}\log q
-       =-\omega(\gamma)\,\partial\operatorname{Orb}(\gamma,\varphi').
+       =-\omega(\gamma)\,\partial\mathrm{Orb}(\gamma,\varphi').
 \]
 The authors prove their spherical-Hecke formula for \(n=1\). The arbitrary-rank version with moving spherical functions is a conjecture in that work. Howard also formulates an arithmetic Siegel–Weil version with Hecke operators and verifies a low-dimensional case. Thus the proposed placement of the operator has mathematical content, with an important distinction between the local theorems and the general assertion. [Li–Rapoport–Zhang, (1.0.4) and Theorem 1.0.1](https://link.springer.com/article/10.1007/s00229-024-01572-0) · [Howard, *Arithmetic Siegel–Weil for the spherical Hecke algebra*](https://arxiv.org/abs/2609.13435)
 
@@ -130,7 +130,7 @@ Use unitary normalization \(L_f(s)=L_{\rm cl}(s+(k-1)/2,f)\). Let \(b_f(p^j)\) b
 \[
  \begin{aligned}
  S_f(X)&=\sum_{p^j\le X}\frac{b_f(p^j)\log p}{p^{j/2}}\log(X/p^j),\\
- r_f&=\operatorname{ord}_{s=1/2}L_f(s),\qquad
+ r_f&=\mathrm{ord}_{s=1/2}L_f(s),\qquad
  \kappa_f=\tfrac12\log N-\log(2\pi)+\frac{\Gamma'}{\Gamma}(k/2),\\
  R_f(X)&=S_f(X)-\kappa_f\log X+\tfrac12r_f(\log X)^2 .
  \end{aligned}
@@ -157,7 +157,7 @@ For the converse, initially for \(\Re z>1/2\),
  \int_1^\infty S_f(X)X^{-z-1}\,dX
                   =-\frac{1}{z^2}\frac{L_f'}{L_f}(1/2+z).
 \]
-Under 3, add a constant to make \(R_f+C_f\) nonnegative on \([1,\infty)\). Its Mellin transform differs from the displayed expression by a rational function with poles only at \(z=0\). If its abscissa of convergence were positive, Landau’s theorem would force a singularity at that **real** abscissa. The only candidate is a zero of \(L_f(1/2+z)\), where the residue is \(-\operatorname{ord}(L_f)/z^2<0\). This is impossible for a nonnegative integral approached from the right. Thus the transform is holomorphic on \(\Re z>0\), excluding complex zeros there as well. The functional equation finishes the proof.
+Under 3, add a constant to make \(R_f+C_f\) nonnegative on \([1,\infty)\). Its Mellin transform differs from the displayed expression by a rational function with poles only at \(z=0\). If its abscissa of convergence were positive, Landau’s theorem would force a singularity at that **real** abscissa. The only candidate is a zero of \(L_f(1/2+z)\), where the residue is \(-\mathrm{ord}(L_f)/z^2<0\). This is impossible for a nonnegative integral approached from the right. Thus the transform is holomorphic on \(\Re z>0\), excluding complex zeros there as well. The functional equation finishes the proof.
 
 This identifies the costs in the cutoff. With \(w_p=(\log p)p^{-1/2}\log(X/p)\), the prime number theorem gives \(\sum_{p\le X}w_p\sim4\sqrt X\). Using \(|b_f(p^j)|\le2\), the absolute budget of prime squares is \(O((\log X)^2)\), that of powers \(j\ge3\) is \(O(\log X)\), and finitely many bad primes cost \(O_f(\log X)\). Thus a prime-only estimate can target a polylogarithmic error. The **bounded remainder** requires retaining the prime powers, the archimedean linear term, and any central-rank quadratic term.
 
@@ -192,9 +192,9 @@ For the **three named forms** there is a direct repair. Their eta products are r
 
 ## 5. What distinguishes the two walls
 
-**Wall 1 admits an exact same-prime geometric realization in dimension zero.** Over \(\mathbf Z[1/6]\), take the finite étale scheme \(Y=\operatorname{Spec}\mathbf Z[1/6,t]/(t^3-2)\). It is also the scheme of nonzero 2-torsion points of \(y^2=x^3-2\). Its permutation representation is \(\mathbf 1\oplus\rho_{\rm std}\). Consequently, for every \(p\nmid6\) and every \(j\ge1\),
+**Wall 1 admits an exact same-prime geometric realization in dimension zero.** Over \(\mathbf Z[1/6]\), take the finite étale scheme \(Y=\mathrm{Spec}\mathbf Z[1/6,t]/(t^3-2)\). It is also the scheme of nonzero 2-torsion points of \(y^2=x^3-2\). Its permutation representation is \(\mathbf 1\oplus\rho_{\rm std}\). Consequently, for every \(p\nmid6\) and every \(j\ge1\),
 \[
- b_{f_{\chi_3}}(p^j)=\#Y(\mathbf F_{p^j})-1.
+ b_{f_{\chi_3}}(p^j)=\mathrm{card}\,Y(\mathbf F_{p^j})-1.
 \]
 The count is exactly the length of the fixed-point locus of the \(j\)-th Frobenius on the geometric fiber. At \(j=1\), identity, transposition, and three-cycle give \(2,0,-1\), respectively. The local factors at 2 and 3 of the cubic Artin quotient are trivial. Thus the proposition turns Wall 1 into a one-sided bound for an explicit weighted sum of **centered finite étale intersection lengths**. No moving modulus or weight-one projector is needed. Positivity of each uncentered length supplies no estimate for that discrepancy. [Cubic Artin representation and modular form](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/108/1/c/a/)
 
@@ -204,15 +204,15 @@ The Stark regulator here can likewise be evaluated already. Writing \(a=\sqrt[3]
 \]
 This is one fixed special value. Darmon–Vonk’s RM points use real quadratic fields in a \(p\)-adic upper half-plane. The quadratic resolvent here is imaginary. Also, in the complex ball for \(U(2,1)\) the stabilizer of a negative line is compact, so a torus with a noncompact real factor cannot fix a point there. Passing to a real cycle or a regulator requires a new comparison with the moving discrepancy above. The known special value does not supply it. [Field and fundamental unit](https://www.lmfdb.org/NumberField/3.1.108.1) · [Darmon–Vonk, *Singular moduli for real quadratic fields*](https://www.math.mcgill.ca/darmon/pub/Articles/Research/69.DV1/paper.pdf)
 
-**Wall 2 also admits exact same-prime intersections, with an instructive Hodge-index calculation.** At a good prime let \(q=p^j\), and let \(\Gamma\) be the graph of the \(q\)-power Frobenius on \(E_{\overline{\mathbf F}_p}\). Then \(\Gamma\cdot\Delta=\#E(\mathbf F_q)\). Put \(H=E\times\{0\}\), \(V=\{0\}\times E\), \(\Gamma^\circ=\Gamma-H-qV\), and \(\Delta^\circ=\Delta-H-V\). Direct intersection gives
+**Wall 2 also admits exact same-prime intersections, with an instructive Hodge-index calculation.** At a good prime let \(q=p^j\), and let \(\Gamma\) be the graph of the \(q\)-power Frobenius on \(E_{\overline{\mathbf F}_p}\). Then \(\Gamma\cdot\Delta=\mathrm{card}\,E(\mathbf F_q)\). Put \(H=E\times\{0\}\), \(V=\{0\}\times E\), \(\Gamma^\circ=\Gamma-H-qV\), and \(\Delta^\circ=\Delta-H-V\). Direct intersection gives
 \[
  (\Gamma^\circ)^2=-2q,\qquad
  (\Delta^\circ)^2=-2,\qquad
- -\Gamma^\circ\cdot\Delta^\circ=q+1-\#E(\mathbf F_q).
+ -\Gamma^\circ\cdot\Delta^\circ=q+1-\mathrm{card}\,E(\mathbf F_q).
 \]
 The Hodge index inequality therefore gives exactly
 \[
-                   |q+1-\#E(\mathbf F_q)|\le2\sqrt q.
+                   |q+1-\mathrm{card}\,E(\mathbf F_q)|\le2\sqrt q.
 \]
 After multiplying by \((\log p)q^{-1}\log(X/q)\), the mixed intersection is precisely the requested summand for \(S_E(X)\). This construction solves the **prime-label** problem outright, for CM and non-CM elliptic curves alike. Its positivity controls one fiber at a time. Summing those individual bounds leaves the \(O(\sqrt X)\) first-prime budget computed above. The bounded-height criterion requires cancellation down to an explicit linear function of \(\log X\) with bounded remainder for \(E_0\).
 

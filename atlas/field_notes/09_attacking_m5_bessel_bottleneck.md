@@ -16,7 +16,7 @@ On the regular positive cell,
  E_F(c)=
  \left(\prod_{i=0}^{s-1}|c_i|^{\,2(2(s-i)+k-1)}\right)
  (|c_s|^2-TT')^{k-1}\,
- \|V_F(\operatorname{bigPt}(c))\|_{\rm HS}^2 .
+ \|V_F(\mathrm{bigPt}(c))\|_{\rm HS}^2 .
 \]
 The density vanishes off the admissible positive locus. In these coordinates \(G(c)=|\prod_{i<s}c_i|^2(|c_s|^2-TT')\). Thus even the *unweighted* energy contains a substantial Jacobian and an orbital transform. The \(2q\) is an additional power of a leading determinant. [Definition of `momL`](../../lean/src/CompanionTheory/AutomorphicTheory/BesselWaveGrids/ProductMoment.lean#L435) · [Top-cell energy](../../lean/src/Formalism/HermitianCurvature/HermitianCurvatureProofs/TriangleInequalityAtPlace.lean#L267) · [Jacobian](../../lean/src/Formalism/FormalDegreeBessel/StatementBF.lean#L144) · [Identification in big-cell coordinates](../../lean/src/CompanionTheory/AutomorphicTheory/NumberFieldModels/StepCpt.lean#L34) · [Support and positivity](../../lean/src/Formalism/HermitianCurvature/HermitianCurvatureProofs/RegularityAtPlaceOfSubadditive.lean#L66)
 
@@ -30,7 +30,7 @@ The quotient measure \(\nu\) disintegrates the product measure along the relativ
  \sum_{\gamma\in\mathrm{IsBPt}}
  w_{\rm Pt}(\gamma)n_{\rm glob}(\gamma)\,
  W(\gamma)^p
- \prod_{v}\operatorname{orbSq}_v\bigl(\operatorname{turnPt}(\gamma_v)\bigr)
+ \prod_{v}\mathrm{orbSq}_v\bigl(\mathrm{turnPt}(\gamma_v)\bigr)
  \ \le\ b^{C_Bm^5f}\prod_v J_v(F_v).
 \]
 Here \(n_{\rm glob}=\texttt{ptWeightG}\). The sum ranges over points admitting an integral matrix representative with nonzero integral \(G_{\rm glob}\). Writing \(D_\ell\) for the arithmetic leading minors, its extra weight is
@@ -62,7 +62,7 @@ With \(p=A_wt^2\) and fixed \(A_w>0\), \(S=\Theta(m^3)\). `weight_le` selects a 
 \[
  \int\!\left(\prod_{i=0}^j l_i(g)^2\right)
  d_\nu\,\|\ell_\nu(\sigma_\nu(g)w)\|^2\,d\nu_q(g)
- \ \le\ \operatorname{Hsq}(s,T,b)^t.
+ \ \le\ \mathrm{Hsq}(s,T,b)^t.
 \]
 The density without the length product has integral one. The scalar lemma uses moments of \(l_0\) and of the successive ratios \(l_{i+1}/l_i\). With \(A_0=N^2Tb^4(6b_v)^{4t}\) and \(R_0=b^2\), its intermediate bound is \((A_0R_0^{2j})^{j+1}\). Applying the two one-sided bounds yields \(|\tau_{\nu,I}|\le H\). [Exterior norm and integral](../../lean/src/CompanionTheory/AutomorphicTheory/BesselWaveGrids/ProductMoment.lean#L44) · [Constants and unit mass](../../lean/src/CompanionTheory/AutomorphicTheory/BesselWaveGrids/ProductMoment.lean#L114) · [Scalar moment lemma](../../lean/src/Development/AbelianVarietyTheory/Proofs/JetHarmonics/ProductMomentBoundDensityMassOne.lean#L33) · [Two-sided coefficient](../../lean/src/CompanionTheory/AutomorphicTheory/BesselWaveGrids/ProductMoment.lean#L335)
 
@@ -70,7 +70,7 @@ The three \(X\)'s have identifiable sources. The number of shifts satisfies \(\b
 \[
  M_{j,q}(F)\le (X^3H^2)^q J(F).
 \]
-The exact arithmetic is particularly informative. Since \(\operatorname{Hsq}(s,T,b)=\max(1,T)b^{20t}\) and \(H=(\operatorname{Hsq}(s,T,b)\operatorname{Hsq}(s,T',b))^{t/2}\),
+The exact arithmetic is particularly informative. Since \(\mathrm{Hsq}(s,T,b)=\max(1,T)b^{20t}\) and \(H=(\mathrm{Hsq}(s,T,b)\mathrm{Hsq}(s,T',b))^{t/2}\),
 \[
  \boxed{\ \log_b(X^3H^2)=3t+40t^2+
  t\log_b\!\bigl(\max(1,T)\max(1,T')\bigr).\ }
@@ -129,7 +129,7 @@ because \(|c_s|^2>TT'\) on the support. It leaves \(M_{s-1,q}/J(F)\) undetermine
 
 A direct weighted \(L^2\) sampling inequality **would** suffice. The precise one-place target is
 \[
- w_v^2(1+d_v)^A n_v W_v^p\,\operatorname{orbSq}_v
+ w_v^2(1+d_v)^A n_v W_v^p\,\mathrm{orbSq}_v
  \ \le\ b^{Cm^a}\max(1,|G_v|^{-1})^A J_v(F_v).
 \]
 The existing shell lemma then gives the global exponent \(a\) for \(a\ge1\). A direct arithmetic sampling bound on the whole sum could bypass this stronger pointwise requirement. For fixed choices of representatives such a proof could bound the positive quadratic form \(\sum_\gamma w_\gamma E_\gamma^*E_\gamma\), where \(E_\gamma\) is the orbital evaluation operator; it must also justify uniformity over the choices entering `orbSq`. Plain \(L^2\) control does not imply this inequality. Unit-mass functions can concentrate near a sample or at arbitrarily large minor. That elementary example diagnoses the missing inference; it is not a counterexample within the discrete-series family. A Schur test needs quantitative kernel bounds for that family with the arithmetic weights included. [Exact one-place target](../../lean/src/Formalism/SharpRestriction/CuspSpanNormBounds/BesselShellMomentBounds.lean#L815) · [Global implication](../../lean/src/Formalism/SharpRestriction/CuspSpanNormBounds/BesselShellMomentBounds.lean#L947)

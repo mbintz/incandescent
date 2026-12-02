@@ -11,7 +11,7 @@ Each item below is a clean, self-contained mathematical mechanism or library pro
 ### A. Algebraic, Spectral & Representation-Theoretic Engines
 
 1. **Yangian `qdet` → Quantum-Comatrix Branching → Radial Bessel Eigenvalue** *(Cluster 2)*
-   - **What it does:** From $\mathfrak{gl}_n$ matrix-unit commutators alone, builds `qminor` / `qdet` ($T_{ab}(u)=u\delta_{ab}+E_{ab}$), proves RTT, centrality, and highest-weight eigenvalue $\prod_j(u-j+\nu_j)$; uses the quantum comatrix identity (`QComatrix`) to decompose restrictions into simultaneous Capelli eigenspaces $\operatorname{CapSp}(E,m)$ indexed by shifting one $m_i$ by $1$; and turns the $(1,1)$ entry of a radial differential operator on a Bessel cell $G=|D_{r+1}|^2-T_z T_{z'}|D_r|^2$ into an explicit scalar $GG(g)x_\rho(Y)$ per component.
+   - **What it does:** From $\mathfrak{gl}_n$ matrix-unit commutators alone, builds `qminor` / `qdet` ($T_{ab}(u)=u\delta_{ab}+E_{ab}$), proves RTT, centrality, and highest-weight eigenvalue $\prod_j(u-j+\nu_j)$; uses the quantum comatrix identity (`QComatrix`) to decompose restrictions into simultaneous Capelli eigenspaces $\mathrm{CapSp}(E,m)$ indexed by shifting one $m_i$ by $1$; and turns the $(1,1)$ entry of a radial differential operator on a Bessel cell $G=|D_{r+1}|^2-T_z T_{z'}|D_r|^2$ into an explicit scalar $GG(g)x_\rho(Y)$ per component.
    - **Source:** `Formalism/RealPlaceAnalysis/StatementE.lean:9`, `HermitianCurvature/CapelliDeterminantAndBranching.lean:99`, `HermitianCurvature/StatementQ.lean:693`.
 
 2. **$2\times 2$ Weyl-Relation RTT, Word Fusion & Scalar-Test Operator Separation** *(Cluster 2)*
@@ -39,7 +39,7 @@ Each item below is a clean, self-contained mathematical mechanism or library pro
 ### B. Analytic, Harmonic & Inequality Engines
 
 7. **Localized Landau–Pintz Window Zero-Free Theorem (`formB` / `lemmaL`)** *(Cluster 1)*
-   - **What it does:** One-sided upper bounds $\mathrm{Gm}(y) \le y^\theta$ on sparse multiplicative windows $[Y, Y^{1+\delta}]$ (for arbitrarily large $Y$, any $\delta>0$) already rule out zeros with $\operatorname{Re} s > \theta$ for any positive Dirichlet series combination—proved via localized Mellin–Taylor coefficients concentrated in $[U, (1+\delta)U]$.
+   - **What it does:** One-sided upper bounds $\mathrm{Gm}(y) \le y^\theta$ on sparse multiplicative windows $[Y, Y^{1+\delta}]$ (for arbitrarily large $Y$, any $\delta>0$) already rule out zeros with $\mathrm{Re} s > \theta$ for any positive Dirichlet series combination—proved via localized Mellin–Taylor coefficients concentrated in $[U, (1+\delta)U]$.
    - **Source:** `Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean:20`.
 
 8. **Huge-Conductor Auxiliary Twist Averaging + Coset Fourier Isolator** *(Cluster 1)*
@@ -55,7 +55,7 @@ Each item below is a clean, self-contained mathematical mechanism or library pro
     - **Source:** `ReciprocityTheory/L2DbarEstimates/HormanderEstimate/Hormander.lean:13`, `JacobianInterpolationStatement.lean:20`, `Development/AbelianVarietyTheory/Proofs/DivisorProofs/L2ExtensionLogCanonical.lean:13`.
 
 11. **Abstract Pure-Real Bost Slope Engine & Hermitian-Lattice `goodBadCut`** *(Clusters 1, 5)*
-    - **What it does:** (a) Pure-real 11-hypothesis engine chaining `count ≤ gain ≤ slope ≤ degree` with entropy error; (b) `slope_good_ge`: for any orthogonal idempotent $e$ with $g e(L)\subseteq L$, $\operatorname{rk}(L\cap\ker e) \le 3\delta\operatorname{rk} L$ ($\delta\le 1/12$), and slope range $Q$, removing the bad direction costs at most $\mu(L\cap\operatorname{im}e) \ge \mu(L) - 12\delta Q$.
+    - **What it does:** (a) Pure-real 11-hypothesis engine chaining `count ≤ gain ≤ slope ≤ degree` with entropy error; (b) `slope_good_ge`: for any orthogonal idempotent $e$ with $g e(L)\subseteq L$, $\mathrm{rk}(L\cap\ker e) \le 3\delta\mathrm{rk} L$ ($\delta\le 1/12$), and slope range $Q$, removing the bad direction costs at most $\mu(L\cap\mathrm{im}e) \ge \mu(L) - 12\delta Q$.
     - **Source:** `Formalism/RankGapBounds/MeanBoundSecondForm.lean:37`, `Development/AbelianVarietyTheory/Proofs/DivisorProofs/MajAtAddRight.lean:111`.
 
 ---
@@ -67,7 +67,7 @@ Each item below is a clean, self-contained mathematical mechanism or library pro
     - **Source:** `Development/ResolutionOfSingularities/Statements.lean`, `EmbeddedResolution/HironakaTheorem.lean:69`.
 
 13. **Torsion-Free Nef Arithmetic Hilbert–Samuel & Axiomatic BGS Heights** *(Cluster 5)*
-    - **What it does:** Proves the full Moriwaki-strength nef arithmetic Hilbert–Samuel theorem ($\log\#\{\text{small sections of }L^m\otimes N\} = \frac{a}{(D+1)!}m^{D+1} + o(m^{D+1})$) and Moriwaki bigness using Minkowski lattice-point counting, Bergman-kernel bounds, and Fubini–Study comparison—completely bypassing analytic torsion and Bismut–Lebeau machinery!
+    - **What it does:** Proves the full Moriwaki-strength nef arithmetic Hilbert–Samuel theorem ($\log\mathrm{card}\{\text{small sections of }L^m\otimes N\} = \frac{a}{(D+1)!}m^{D+1} + o(m^{D+1})$) and Moriwaki bigness using Minkowski lattice-point counting, Bergman-kernel bounds, and Fubini–Study comparison—completely bypassing analytic torsion and Bismut–Lebeau machinery!
     - **Source:** `GroundTheory/HeightsAndTheta/Heights/HilbertSamuel/`, `Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithHilbertSamuelOfPrincipalisation.lean:11`.
 
 14. **Stuhler–Grayson Harder–Narasimhan Theory for Euclidean & Hermitian Lattices** *(Cluster 3)*

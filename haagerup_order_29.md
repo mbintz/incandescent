@@ -75,7 +75,7 @@ Both shifts are tested individually in $\mathbb Z_m$, including at composite ord
 $$
 Q(h,t)=\gamma^4(m\mathbf1_{h=0}+a-1)^2+\gamma^2(m\mathbf1_{t=0}-1).
 $$
-Using $m=d-d^{-1}$ yields the three values above. In particular the exact expression preceding the asymptotic in H17(2) is correct. Its expansion is $m^{-1}\operatorname{Tr}(C^4)=2+3/m+O(m^{-2})$. The negative correction in H13 pertains to the HI matrix $A$.
+Using $m=d-d^{-1}$ yields the three values above. In particular the exact expression preceding the asymptotic in H17(2) is correct. Its expansion is $m^{-1}\mathrm{Tr}(C^4)=2+3/m+O(m^{-2})$. The negative correction in H13 pertains to the HI matrix $A$.
 
 ## Two qualifications for H17
 

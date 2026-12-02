@@ -1,7 +1,7 @@
 **Wall 1 has a positive geometric answer at the local level.** There is a fixed pair of CM elliptic curves over \(\mathbb Q\) and a fixed formal map between them whose \(N\)-jet has denominator
 \[
 \boxed{\displaystyle
-d_N=\prod_{\substack{p\nmid 6\\ \operatorname{Frob}_p\text{ is a three-cycle}}}
+d_N=\prod_{\substack{p\nmid 6\\ \mathrm{Frob}_p\text{ is a three-cycle}}}
 p^{v_p(N!)}.}
 \]
 This holds for every \(N\), away from 2 and 3. At \(p=7\) the first denominator is visible in the coefficient \(-3/7\). At \(p=31\) the entire formal map is integral. Both primes are \(1\bmod 3\) and inert in the auxiliary field \(\mathbb Q(i)\).
@@ -66,8 +66,8 @@ Let \(J_N(h)\) be the linear map on truncated local rings induced by substitutio
 \[
 v_p(d_N)=
 \begin{cases}
-v_p(N!),&\operatorname{Frob}_p\text{ is a three-cycle},\\
-0,&\operatorname{Frob}_p\text{ is an identity or a transposition}.
+v_p(N!),&\mathrm{Frob}_p\text{ is a three-cycle},\\
+0,&\mathrm{Frob}_p\text{ is an identity or a transposition}.
 \end{cases}
 \]
 
@@ -106,7 +106,7 @@ This gives a precise answer about the earlier cancellation. Conjugating a theta 
 
 ### The sharp obstruction for passive twists
 
-Let \(V\) be a finite free unramified Artin lattice and \(J:M\to M'\) an integral local jet map between free lattices. For the external twist \(J\otimes1_V\), each Smith elementary divisor of \(J\) occurs exactly \(\operatorname{rk}V\) times. Inserting an invertible integral Frobenius matrix on the \(V\)-factor gives the same answer. This follows by tensoring a Smith normal form. For a finite étale pullback, derivations extend uniquely, and \((D\otimes1)^p=D^p\otimes1\). Similarly, tensoring a crystal with a finite-image unit-root factor preserves its Newton slopes, with multiplicities. At \(p>3\) a saturated filtration of an \(S_3\)-lattice with free quotients splits equivariantly by averaging a splitting over \(S_3\).
+Let \(V\) be a finite free unramified Artin lattice and \(J:M\to M'\) an integral local jet map between free lattices. For the external twist \(J\otimes1_V\), each Smith elementary divisor of \(J\) occurs exactly \(\mathrm{rk}V\) times. Inserting an invertible integral Frobenius matrix on the \(V\)-factor gives the same answer. This follows by tensoring a Smith normal form. For a finite étale pullback, derivations extend uniquely, and \((D\otimes1)^p=D^p\otimes1\). Similarly, tensoring a crystal with a finite-image unit-root factor preserves its Newton slopes, with multiplicities. At \(p>3\) a saturated filtration of an \(S_3\)-lattice with free quotients splits equivariantly by averaging a splitting over \(S_3\).
 
 These statements cover passive level labels, external coefficient twists, and changes of integral frame. They leave room for Frobenius **comparisons**. For example, on the standard rank-two lattice the determinant of \((1+p)I-\rho(g)\) is respectively
 \[
@@ -114,7 +114,7 @@ p^2,\qquad p(p+2),\qquad p^2+3p+3
 \]
 for identity, transposition, and three-cycle. This already distinguishes the classes locally. The formal map in §1 goes further by realizing the distinction in one rational jet map for all primes simultaneously.
 
-The repository’s actual prime input uses \(\operatorname{partner}(t,i\,\mathrm{Frob}_p)\) in the abelian host group. Changing \(K_2\) can select different global automorphic representations. Keeping this particular jet map and its partner rule while attaching a level label leaves its elementary divisors as above. A proof using §1 would have to estimate a different map. [Definition of the partner and local prime sum](lean/src/Formalism/SizeWindowBrackets/FirstPrimeNeSecondPrime.lean#L75) · [Inert-prime content bound](lean/src/Development/AbelianVarietyTheory/Definitions/Jets/DepthNumbersThresholdEq.lean#L148)
+The repository’s actual prime input uses \(\mathrm{partner}(t,i\,\mathrm{Frob}_p)\) in the abelian host group. Changing \(K_2\) can select different global automorphic representations. Keeping this particular jet map and its partner rule while attaching a level label leaves its elementary divisors as above. A proof using §1 would have to estimate a different map. [Definition of the partner and local prime sum](lean/src/Formalism/SizeWindowBrackets/FirstPrimeNeSecondPrime.lean#L75) · [Inert-prime content bound](lean/src/Development/AbelianVarietyTheory/Definitions/Jets/DepthNumbersThresholdEq.lean#L148)
 
 ## 3. The global estimate and an unconditional oscillation theorem
 
@@ -200,7 +200,7 @@ It is regular at the real point \(1/2\). For the prime sum, removing the repeate
 \]
 The last sum converges absolutely near \(\rho\) and \(1/2\). The term \(H(2s)\) is regular at both points by classical nonvanishing on \(\Re s=1\). Thus the Mellin transform of \(\vartheta_C-\vartheta/3\) is regular at \(1/2\) and has residue \(m/(3\rho)\) at \(\rho\).
 
-For either discrepancy \(D(x)\), an eventual upper bound \(D(x)\le a\sqrt x\) makes \(a\sqrt x-D(x)\) eventually nonnegative. Landau’s theorem and the absence of real singularities for \(s>1/2\) give convergence there. Compare the absolute value of its transform at \(\sigma+i\gamma\) with its transform at \(\sigma\), multiply by \(\sigma-1/2\), and let \(\sigma\downarrow1/2\). This gives \(a\ge|\operatorname{res}_\rho|\). Applying the same argument to \(-D\) gives the other sign. The certified interval, together with \(|2^\rho-2|\ge2-\sqrt2\), gives the constants above.
+For either discrepancy \(D(x)\), an eventual upper bound \(D(x)\le a\sqrt x\) makes \(a\sqrt x-D(x)\) eventually nonnegative. Landau’s theorem and the absence of real singularities for \(s>1/2\) give convergence there. Compare the absolute value of its transform at \(\sigma+i\gamma\) with its transform at \(\sigma\), multiply by \(\sigma-1/2\), and let \(\sigma\downarrow1/2\). This gives \(a\ge|\mathrm{res}_\rho|\). Applying the same argument to \(-D\) gives the other sign. The certified interval, together with \(|2^\rho-2|\ge2-\sqrt2\), gives the constants above.
 
 In particular a Bost estimate forcing \(E_n\) eventually to have one sign, or forcing \(E_n=o(\sqrt n)\), would be false. A one-sided \(O_\varepsilon(n^{1/2+\varepsilon})\) estimate has exactly the right strength.
 

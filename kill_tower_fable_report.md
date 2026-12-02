@@ -73,7 +73,7 @@ Check against the Lean sizes:
 
 ## 3. The naive candidates
 
-**Lemma 2 ($u_0$‑invariance).** For fixed $T,h,a,b$, the count $\#\{t:\ t,\ t+ah,\ t+bh\in T+u_0\}$ does not depend on $u_0$ (substitute $t\mapsto t+u_0$). So every translate has the same number of bad windows at every prime. The $u_0$‑average in `topExcess` (line 52) fixes the position of $T_2$ relative to tops and kills characters nontrivial on $H$; it cannot dilute internal configurations.
+**Lemma 2 ($u_0$‑invariance).** For fixed $T,h,a,b$, the count $\mathrm{card}\{t:\ t,\ t+ah,\ t+bh\in T+u_0\}$ does not depend on $u_0$ (substitute $t\mapsto t+u_0$). So every translate has the same number of bad windows at every prime. The $u_0$‑average in `topExcess` (line 52) fixes the position of $T_2$ relative to tops and kills characters nontrivial on $H$; it cannot dilute internal configurations.
 
 **Lemma 3 (three in a row is fatal).** Let $l$ be inert with step $h$, $\mathrm{ord}(h)\ge3$, and $x,x+h,x+2h\in T_2+u_0$. Inert words alternate up/down (`OrbitParity`, `lean/src/Formalism/RankGapBounds/ConjInOrbit.lean:16-17`). Then:
 - `ThmB` clause 1 fails its no‑three hypothesis.

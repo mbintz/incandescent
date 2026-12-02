@@ -252,7 +252,7 @@ $$\int 2^n\frac{|F|^2_{K+E}\,e^{-\psi}}{1+\delta^2\psi^2}\,d\mu \le \frac{34}{\d
 
 **Arithmetic Hilbert–Samuel** (`Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/SmallSecTensTriv.lean:14`): for nef L and any N,
 
-$$\log\#\{\text{small sections of }L^m\otimes N\} = \frac{a}{(D+1)!}m^{D+1}+o(m^{D+1}).$$
+$$\log\mathrm{card}\{\text{small sections of }L^m\otimes N\} = \frac{a}{(D+1)!}m^{D+1}+o(m^{D+1}).$$
 
 This is the full nef version (Moriwaki-strength).
 

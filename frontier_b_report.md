@@ -12,9 +12,9 @@ We inspected the exact spectral positivity and Bessel Relative Trace Formula mod
 
 ### What It Actually Proves — and Why It Cannot Replace $D^p \equiv 0$ + Bost Slopes Alone
 1. **Actual role in the RH/GRH proof:** On unitary pairs $U(k) \subset U(k + 2r + 1)$ over $E^+$ (with GGP-interlacing highest weights `InterlaceS (uS D u τ) (lamS D.R (D.hc τ))`), the Bessel RTF proves **approximate orthogonality** of Bessel-projected Poincaré series columns (`‖K_{u,u} - I‖_{HS} ≪ 1` and `‖K_{u,u'}‖_{HS} ≪ b^{-7}` via `cTvF`). This feeds *solely* into the orthogonality-defect parameters $(\eta, e)$ of Bost's slope inequality (`SlopeIneq` in [MeanBoundSecondForm.lean](lean/src/Formalism/RankGapBounds/MeanBoundSecondForm.lean)), preventing rank collapse of the integral lattice.
-2. **Why the pure Bessel RTF never touches the critical strip $0 < \operatorname{Re}(s) < 1$ directly:**
+2. **Why the pure Bessel RTF never touches the critical strip $0 < \mathrm{Re}(s) < 1$ directly:**
    - Its **spectral side** evaluates only central $L$-values $L(\frac{1}{2}, \Pi \times \pi) \ge 0$ (GGP / Ichino–Ikeda).
-   - Its **geometric side** sums local Bessel orbital integrals (`OrbInt` / `WittOrbitTheorem` / `MLatticeCond`), whose finite-place Euler products evaluate $\zeta$- and $L$-values only in the region of absolute convergence $\operatorname{Re}(s) \ge 3$ (`GL5LogLValueBoundByZeta`: `∀ i ≥ 3, |log lValEta E i| ≤ f * log ζ(i)`).
+   - Its **geometric side** sums local Bessel orbital integrals (`OrbInt` / `WittOrbitTheorem` / `MLatticeCond`), whose finite-place Euler products evaluate $\zeta$- and $L$-values only in the region of absolute convergence $\mathrm{Re}(s) \ge 3$ (`GL5LogLValueBoundByZeta`: `∀ i ≥ 3, |log lValEta E i| ≤ f * log ζ(i)`).
    - **Conclusion:** The pure Bessel RTF on $U(k) \subset U(k + 2r + 1)$ never generates the prime-weighted Weil distribution $W_\pi(\Phi)$. That is precisely why Alpoge's proof had to pivot from pure GGP determinants (items 4 & 7 of [remark.pdf](remark.pdf)) to $D^p \equiv 0$ + Bost slopes (items 2 & 13) to produce `ASK`.
 
 ---
@@ -31,9 +31,9 @@ $$1 \le \frac{1}{\pi} \int_{-\infty}^\infty \left|L(\tfrac{1}{2}+it, \pi_f) M_X(
   - Averaging over a **large family** $\mathcal{F}$ (e.g. twists $\pi_f \otimes \chi$ of conductor $Q \gg X^C$) controls the off-diagonal terms via orthogonality, but dropping to the single term $\chi = 1$ loses a factor of $|\mathcal{F}|$, yielding only zero-density rather than RH for $\pi_f$.
   - **Key structural lesson:** To beat the drop-to-one-term loss without $D^p \equiv 0$, *every* member $\Pi \in \mathcal{F}$ must share the same zero $\rho_0$ (e.g. base change $\mathrm{BC}_{E^+/\mathbb{Q}}(\pi_f)$ for abelian $E^+/\mathbb{Q}$, which is unconditionally automorphic by Arthur–Clozel, or higher-rank lifts carrying $\pi_f$).
 
-### Route B.2: Newton–Thorne Symmetric Powers $\operatorname{Sym}^m(\pi_f)$ ($m \ge 1$)
-By Newton–Thorne (2021), $\operatorname{Sym}^m(\pi_f)$ is cuspidal automorphic on $\mathrm{GL}_{m+1}/\mathbb{Q}$ for every $m \ge 1$, with local Dirichlet coefficients $U_m(\cos\theta_p) = \frac{\sin((m+1)\theta_p)}{\sin\theta_p}$.
-- **Sharp No-Go Check:** For *any* non-negative trigonometric polynomial $P_M(\theta) = \sum_{k=0}^M b_k U_k(\cos\theta) \ge 0$ with $b_k \ge 0$, integrating $P_M(\theta)(1 - \cos\theta) \ge 0$ against the Sato–Tate measure $\frac{2}{\pi}\sin^2\theta\,d\theta$ forces **$b_1 \le 2 b_0$** uniformly in $M$. Hence classical $\sigma \to 1^+$ positivity using all symmetric powers can never escape the pole at $s = 1$ to reach $\operatorname{Re}(s) < 1 - \varepsilon$.
+### Route B.2: Newton–Thorne Symmetric Powers $\mathrm{Sym}^m(\pi_f)$ ($m \ge 1$)
+By Newton–Thorne (2021), $\mathrm{Sym}^m(\pi_f)$ is cuspidal automorphic on $\mathrm{GL}_{m+1}/\mathbb{Q}$ for every $m \ge 1$, with local Dirichlet coefficients $U_m(\cos\theta_p) = \frac{\sin((m+1)\theta_p)}{\sin\theta_p}$.
+- **Sharp No-Go Check:** For *any* non-negative trigonometric polynomial $P_M(\theta) = \sum_{k=0}^M b_k U_k(\cos\theta) \ge 0$ with $b_k \ge 0$, integrating $P_M(\theta)(1 - \cos\theta) \ge 0$ against the Sato–Tate measure $\frac{2}{\pi}\sin^2\theta\,d\theta$ forces **$b_1 \le 2 b_0$** uniformly in $M$. Hence classical $\sigma \to 1^+$ positivity using all symmetric powers can never escape the pole at $s = 1$ to reach $\mathrm{Re}(s) < 1 - \varepsilon$.
 
 ### Route B.3: Eichler–Selberg / Petersson Formula + Newly Proved Dirichlet GRH (Concrete Calculation on Ramanujan's $\Delta$)
 Because $\dim S_{12}(\mathrm{SL}_2(\mathbb{Z})) = 1$, the holomorphic Eichler–Selberg / Petersson trace formula isolates $W_\Delta(\Phi)$ with **zero drop-to-one-term loss**!

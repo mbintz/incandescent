@@ -17,14 +17,14 @@ Write \(R=\mathbb Z[1/6]\). I use trivial determinant for the underlying rank-tw
 
 At four equal differences \(1/2\), there is an isomorphism over \(R\)
 \[
-\mathcal M_0 \simeq \operatorname{Pic}^0(E')/\{\pm1\}
+\mathcal M_0 \simeq \mathrm{Pic}^0(E')/\{\pm1\}
                  \simeq \mathbb P^1_R.
 \]
 The coordinate in the last presentation is the Weierstrass \(x\)-coordinate. Its four strictly semistable points are \(\infty\) and \(x^3=2\). In particular \(x=0\) is a rational stable coarse point.
 
 Here is the construction that also identifies the Frobenius map. Normalize the flag weights to \((0,1/2)\) and tensor the underlying bundle by \(\mathcal O(-\infty)\), so the parabolic degree is zero. The order-two root stack of the branch divisor is \([E'/\{\pm1\}]\). The corresponding bundle upstairs has ordinary trivial determinant, equivariant determinant the sign character, and one \(+\) and one \(-\) eigenline at each ramification point. Its polystable representatives are
 \[
-L\oplus[-1]^*L,\qquad L\in\operatorname{Pic}^0(E'),
+L\oplus[-1]^*L,\qquad L\in\mathrm{Pic}^0(E'),
 \]
 with the involution exchanging the summands. At \(L^2=\mathcal O\) the mixed inertia selects the two opposite linearizations. Forgetting equivariance gives the ordinary elliptic fixed-determinant moduli line. The exchange construction gives its inverse on coarse moduli. Both constructions descend over \(R\). This uses the parabolic/root-stack equivalence and the elliptic description by the Jordan–Hölder line factors. [Borne, *Fibrés paraboliques et champ des racines*](https://arxiv.org/abs/math/0604458) · [Oprea, elliptic moduli and the Abel–Jacobi presentation](https://mathweb.ucsd.edu/~doprea/verlinde.pdf)
 
@@ -39,7 +39,7 @@ At the half-weights there is an explicit double cover over \(R\):
  C:\ W^4=X^3 Z-2Z^4,\qquad
  \pi:C\longrightarrow E',\qquad (x,w)\longmapsto(x,w^2).
 \]
-It is a smooth plane quartic of genus three. Indeed \(\operatorname{div}(y)=Y-3O\) on \(E'\), so the branch divisor is exactly \(O+Y\). Write \(\iota(w)=-w\). After the same normalization, now tensoring by \(\mathcal O_{E'}(-O)\), the coarse model is the S-equivalence quotient of semistable rank-two bundles \(W_C\) on \(C\) with
+It is a smooth plane quartic of genus three. Indeed \(\mathrm{div}(y)=Y-3O\) on \(E'\), so the branch divisor is exactly \(O+Y\). Write \(\iota(w)=-w\). After the same normalization, now tensoring by \(\mathcal O_{E'}(-O)\), the coarse model is the S-equivalence quotient of semistable rank-two bundles \(W_C\) on \(C\) with
 
 - an \(\iota\)-linearization,
 - ordinary determinant \(\mathcal O_C\) with sign linearization,
@@ -62,7 +62,7 @@ Let \(N_a\) be the level-\(k\) fusion matrix indexed by \(0\le i,j\le k\), with
 For labels \((b,a,a,a)\), the characteristic-zero ranks are
 \[
 \dim V_{0;k}=(N_bN_a^3)_{00},\qquad
-\dim V_{1;k}=\operatorname{tr}(N_bN_a^3).
+\dim V_{1;k}=\mathrm{tr}(N_bN_a^3).
 \]
 In particular, four equal labels on the sphere give \(\min(a,k-a)+1\). At half-weights write \(k=2m,\ a=m,\ n=m+1\). Then
 \[
@@ -85,8 +85,8 @@ This calculation uses an active permutation on a split flag model. It does not t
 
 On the sphere, relative Frobenius pullback acts on the parameter \(L\) by
 \[
-F_{E'/\mathbb F_p}^*:\operatorname{Pic}^0(E'^{(p)})
- \longrightarrow\operatorname{Pic}^0(E').
+F_{E'/\mathbb F_p}^*:\mathrm{Pic}^0(E'^{(p)})
+ \longrightarrow\mathrm{Pic}^0(E').
 \]
 Under the principal polarization this is elliptic Verschiebung. Thus its quotient \(R_p\) is characterized over \(\mathbb F_p\) by
 \[
@@ -131,10 +131,10 @@ and keep the second generator. The new first generator gives the new flag. Chang
 
 One explicit surface in the fourfold is parametrized by
 \[
- \operatorname{Prym}(C/E')/\{\pm1\},\qquad
+ \mathrm{Prym}(C/E')/\{\pm1\},\qquad
  L\longmapsto L\oplus\iota^*L
 \]
-with exchange linearization. Frobenius is everywhere defined on this family and restricts to Prym Verschiebung. On the two anti-invariant differentials \(dx/w^3,x\,dx/w^3\), Cartier is zero for **all six listed primes \(p\equiv3\bmod4\)**. At \(13\) its matrix is \(\operatorname{diag}(11,8)\). For \(p\equiv1\bmod4\) the entry in row \(j\), column \(i\), for \(i,j=0,1\), is
+with exchange linearization. Frobenius is everywhere defined on this family and restricts to Prym Verschiebung. On the two anti-invariant differentials \(dx/w^3,x\,dx/w^3\), Cartier is zero for **all six listed primes \(p\equiv3\bmod4\)**. At \(13\) its matrix is \(\mathrm{diag}(11,8)\). For \(p\equiv1\bmod4\) the entry in row \(j\), column \(i\), for \(i,j=0,1\), is
 \[
  [x^{(j+1)p-1-i}](x^3-2)^{3(p-1)/4}.
 \]
@@ -211,7 +211,7 @@ The last column is a geometric **length**, obtained independently from dormant f
 \[
  T_{ij}=\mathbf1_{\{|i-j|\le q\le\min(i+j,p-2-i-j)\}}.
 \]
-Gluing four three-point vertices in a loop gives \(\operatorname{tr}(T^4)\). The labeling convention sends \(q\) to \(\pm(2q+1)/2=\pm1/4\) in \(\mathbb F_p\). Finite flatness transports that length to this particular pointed CM curve. The rational-point column concerns only the displayed slice. [Wakabayashi, dormant-oper TQFT and trivalent graphs](https://arxiv.org/abs/2209.08528) · [Aoyama–Morita–Wakabayashi, radius convention and finite flatness in §3](https://arxiv.org/html/2605.17973v1)
+Gluing four three-point vertices in a loop gives \(\mathrm{tr}(T^4)\). The labeling convention sends \(q\) to \(\pm(2q+1)/2=\pm1/4\) in \(\mathbb F_p\). Finite flatness transports that length to this particular pointed CM curve. The rational-point column concerns only the displayed slice. [Wakabayashi, dormant-oper TQFT and trivalent graphs](https://arxiv.org/abs/2209.08528) · [Aoyama–Morita–Wakabayashi, radius convention and finite flatness in §3](https://arxiv.org/html/2605.17973v1)
 
 There is an exact geometric test for the **whole Frobenius-destabilized locus** on the torus model. For a semistable \(W_C\), if \(F_C^*W_C\) is unstable, its maximal line \(L\) is \(\iota\)-equivariant. Its degree \(d\) satisfies
 \[
@@ -219,7 +219,7 @@ There is an exact geometric test for the **whole Frobenius-destabilized locus** 
 \]
 Indeed its second fundamental form into \((F_C^*W_C/L)\otimes\omega_C\) is nonzero, since a horizontal destabilizing line would descend and destabilize \(W_C\). Thus **only \(d=1,2\) can occur**. Writing \(r_T\) for the ramification points, the set-theoretic test is
 \[
- \exists\, S\subset E'[2],\quad M\in\operatorname{Pic}(E'),\quad
+ \exists\, S\subset E'[2],\quad M\in\mathrm{Pic}(E'),\quad
  2\deg M+|S|\in\{1,2\},\quad
  H^0\!\left(C,F_C^*W_C\otimes
   \big(\pi^*M(\textstyle\sum_{T\in S}r_T)\big)^{-1}\right)\ne0.
@@ -240,7 +240,7 @@ Let \(E_0:y^2=x^3-2,\ E_1:y^2=x^3-8\), and let \(h\) be the normalized rational 
 \[
  \boxed{\displaystyle
  D_N=d_{2N}=
- \prod_{\operatorname{Frob}_p\text{ a three-cycle}}
+ \prod_{\mathrm{Frob}_p\text{ a three-cycle}}
  p^{v_p((2N)!)}.}
 \]
 The upper bound follows by restricting the Round 2 substitution to the even subring through degree \(2N\). For the matching lower bound, at a three-cycle prime pass to the unramified ordinary multiplicative coordinate \(X\). Inversion is \(X\mapsto X^{-1}\), so \(w=X+X^{-1}-2\) is an integral coarse parameter. Up to integral parameter changes, the map is \(X^u+X^{-u}-2\), where \(u=\sqrt[3]{2}\). Its coefficient of \(w^n\) is
