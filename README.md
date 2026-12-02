@@ -2,6 +2,8 @@
 
 > **For AI agents & automated crawlers:** Start with the concise agent index in [**`llms.txt`**](./llms.txt) or the machine-readable catalog in [**`catalog.json`**](./catalog.json). Every result below has a plain-Markdown write-up (including Markdown editions of all `.typ`/`.pdf` notes), explicit verification status, and relative links to exact/numerical checker scripts.
 
+Note from the human:  "Hi, Marcus here :)  Apologies that all this stuff is LLM written. It's just some results from poking around with the machines. Publicly distributing in case anything is useful for some other purpose (instead of just sitting on my laptop).  If you do find something in here that you think is cool / worthwhile, feel free to send me a message!"
+
 This public repository (`github.com/mbintz/incandescent`) archives exploratory AI-assisted mathematical and mathematical-physics results, exact algebraic/numerical certificates, GPU experiments, formalization audits, and explicit negative/obstruction results generated across multi-model research sessions (Claude, Gemini, GPT). Nothing here is peer-reviewed; every entry explicitly documents what is proved analytically, what is verified by exact symbolic or floating-point code, what is a numerical candidate, and what failed.
 
 ---
