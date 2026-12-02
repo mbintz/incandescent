@@ -1,0 +1,71 @@
+==============================================================================================================
+1. THE DICTIONARY   mean_{Cl(-d)} logPeriod   vs   gamma + log(2 pi/sqrt d) - L'/L(1,chi_-d)     [Lean: ClassMean]
+==============================================================================================================
+  d=     3  h=  1  class mean =   1.497504971006675655836   formula =   1.497504971006675655836   diff = -4.8e-35
+  d=     4  h=  1  class mean =   1.476335965973618862361   formula =   1.476335965973618862361   diff = 1.2e-34
+  d=     7  h=  1  class mean =   1.426501966789501312658   formula =   1.426501966789501312658   diff = 4.8e-35
+  d=     8  h=  1  class mean =   1.396083366270251338912   formula =   1.396083366270251338912   diff = 7.2e-35
+  d=    11  h=  1  class mean =    1.30036339920873399723   formula =    1.30036339920873399723   diff = -4.8e-35
+  d=    15  h=  2  class mean =   1.324437560431346319802   formula =   1.324437560431346319802   diff = 0.0
+  d=    19  h=  1  class mean =    1.02778692351536970267   formula =    1.02778692351536970267   diff = 2.4e-35
+  d=    23  h=  3  class mean =   1.269466571384750824276   formula =   1.269466571384750824276   diff = -4.8e-35
+  d=    47  h=  5  class mean =   1.131178049809598962216   formula =   1.131178049809598962216   diff = -1.2e-34
+  d=    71  h=  7  class mean =   1.066328053734762418654   formula =   1.066328053734762418654   diff = -2.6e-34
+  d=   163  h=  1  class mean =  -2.300109498376026626729   formula =  -2.300109498376026626729   diff = -1.4e-34
+  d=   311  h= 19  class mean =  0.7465350324294252042708   formula =  0.7465350324294252042708   diff = -9.6e-35
+  d=  1019  h= 13  class mean = -0.1752889299415627948629   formula = -0.1752889299415627948629   diff = -3.7e-34
+  d= 10007  h= 77  class mean =  -1.145677706341289268764   formula =  -1.145677706341289268764   diff = 2.4e-34
+
+==============================================================================================================
+2. THE PHYSICAL SIDE BY EWALD SUMMATION
+==============================================================================================================
+  log gas / vortex lattice, triangular: Ewald g = -1.32111742842803791498987
+      -1/2[gamma + log(2 pi^2/sqrt 3) - L'/L(1,chi_-3)]   = -1.32111742842803791498987   (= Faltings height -0.748752485503 - (1/2) log pi)
+  log gas / vortex lattice, square    : Ewald g = -1.31053292591150951825228
+      -1/2[gamma + log(2 pi^2/sqrt 4) - L'/L(1,chi_-4)]   = -1.31053292591150951825228   (= Faltings height -0.738167982987 - (1/2) log pi)
+  square - triangular = 0.010584502516528396738
+  Wigner crystal (1/r), triangular: Ewald Z = -3.9210315786397833024;  6 (sqrt3/2)^(1/2) zeta(1/2) L(1/2,chi_-3) = -3.9210315786397833024
+  Wigner crystal (1/r), square    : Ewald Z = -3.9002649200019558828;  4 zeta(1/2) L(1/2,chi_-4)               = -3.9002649200019558828
+      energy per electron: triangular -1.106102587 e^2/a,  square -1.10024442 e^2/a   (pi a^2 n = 1)
+      shear modulus  mu = -(energy density)/8 = 0.245064474 e^2 n^(3/2);   T=0 KTHNY estimate Gamma_m = 2^(9/2) pi^(3/2)/(3^(3/4)|zeta_K(1/2)|) = 78.71094
+      finite-difference shear stiffness d^2u/dgamma^2 (1/r): 0.245064468   predicted 0.245064474
+      finite-difference shear stiffness d^2u/dgamma^2 (log): 0.124999997   predicted 0.125
+
+==============================================================================================================
+3. THE SAME ENERGIES FROM PRIMES <= 1e+09    g_hat(x) = 1/2 [ASK(x)/x - log x + 1 - log(2 pi^2/sqrt d)]
+      ASK(x) = sum_{n<=x} Lambda(n) (1 - chi(n)) (x/n - 1)      [Lean: ASK with w = 1; AskMainBalance]
+==============================================================================================================
+  sieve done in 11 s;  psi(X)/X = 1.00000160
+  d=3:  exact g = -1.3211174284;   sum_rho 1/(rho(1-rho)) = 0.1132299699  (zeta: 0.0461914179)
+      primes <= 9.91e+02:  g_hat = -1.320909906   error = +2.08e-04   bound if all zeros are on the line: 2.98e-03
+      primes <= 9.98e+04:  g_hat = -1.321069362   error = +4.81e-05   bound if all zeros are on the line: 2.57e-04
+      primes <= 9.93e+06:  g_hat = -1.321113175   error = +4.25e-06   bound if all zeros are on the line: 2.53e-05
+      primes <= 1.00e+09:  g_hat = -1.321117229   error = +2.00e-07   bound if all zeros are on the line: 2.52e-06
+      max |error| / bound over all 1364 checkpoints x >= 100: 0.505
+  d=4:  exact g = -1.3105329259;   sum_rho 1/(rho(1-rho)) = 0.1555679799  (zeta: 0.0461914179)
+      primes <= 9.91e+02:  g_hat = -1.309553993   error = +9.79e-04   bound if all zeros are on the line: 3.74e-03
+      primes <= 9.98e+04:  g_hat = -1.310604496   error = -7.16e-05   bound if all zeros are on the line: 3.25e-04
+      primes <= 9.93e+06:  g_hat = -1.310524596   error = +8.33e-06   bound if all zeros are on the line: 3.21e-05
+      primes <= 1.00e+09:  g_hat = -1.310533949   error = -1.02e-06   bound if all zeros are on the line: 3.19e-06
+      max |error| / bound over all 1364 checkpoints x >= 100: 0.547
+  square - triangular from primes alone: 0.010583279    exact: 0.010584503
+
+==============================================================================================================
+4. THE SAME ENERGIES FROM ZEROS (0 < Im rho < 300)     g = -1/4 [gamma + log(4 pi^3)] + 1/4 sum_rho 1/(rho(1-rho))
+==============================================================================================================
+  L(s,chi_-3): 189 sign changes on Re s = 1/2 (main term of the zero count, theta(T)/pi: 189.4);  first: 8.0397, 11.2492, 15.7046, 18.2620
+      2 sum 1/(1/4+gamma^2) = 0.1068921  + smooth tail 0.0063285 = 0.1132207     exact C = 0.1132300
+  L(s,chi_-4): 203 sign changes on Re s = 1/2 (main term of the zero count, theta(T)/pi: 203.2);  first: 6.0209, 10.2438, 12.9881, 16.3426
+      2 sum 1/(1/4+gamma^2) = 0.1489308  + smooth tail 0.0066338 = 0.1555646     exact C = 0.1555680
+  E_square - E_triangular = 1/4 [C(chi_-4) - C(chi_-3)]:  from zeros 0.0105860   exact 0.0105845
+
+==============================================================================================================
+5. THE REVERSE DIRECTION IN MINIATURE: RAYLEIGH'S SUMS  S_a = sum'_{l in Z[i]} l^-a = (2w)^a H_a / a!
+==============================================================================================================
+  lemniscate constant w = 2.6220575542921198105;  S_4 = w^4/15 = 3.15121200215;  Rayleigh's coefficient 3 S_4^2/pi^4 = 0.305827833
+  H_4 .. H_24 = 1/10, 3/10, 567/130, 43659/170, 392931/10, 1724574159/130
+  numerator of H_a is a product of primes = 3 mod 4 only, for a in [4, 8, 12, 16, 20, 24, 28, 32, 44]
+  H_1200:  p : v_p(H_a) | a p/(p^2-1) = a/p + a/p^3 + ...
+     3: 448 | 450.0   7: 173 | 175.0   11: 108 | 110.0   19: 63 | 63.3   23: 52 | 52.3   31: 38 | 38.8   43: 27 | 27.9   47: 25 | 25.5   59: 20 | 20.3   67: 17 | 17.9   71: 16 | 16.9   79: 15 | 15.2
+
+figure written to /home/marcus/GitHub/mbintz/incandescent/manin_lattice_demo.png

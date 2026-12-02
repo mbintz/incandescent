@@ -1,0 +1,24 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor artifacts
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local virtual environments
+.venv/
+venv/
+
+# Unpacked 175k-file Lean archive (distributed via lean.tar.gz.part*)
+lean/
+
